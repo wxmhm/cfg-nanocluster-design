@@ -1,0 +1,28 @@
+{
+  "spreads": [
+    {
+      "w": 0,
+      "delta_pre": 0.9532,
+      "delta_post": -0.0001,
+      "good_pct": 100
+    },
+    {
+      "w": 1,
+      "delta_pre": 1.3799,
+      "delta_post": 0.013,
+      "good_pct": 100
+    },
+    {
+      "w": 2,
+      "delta_pre": 3.4576,
+      "delta_post": 0.0002,
+      "good_pct": 100
+    },
+    {
+      "w": 4,
+      "delta_pre": 8.8036,
+      "delta_post": -2803.4397,
+      "good_pct": 30
+    }
+  ]
+}

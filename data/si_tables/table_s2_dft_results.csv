@@ -1,0 +1,14 @@
+Structure ID,Target Tier,Dominant Element,Full Composition,DFT E_form (eV/atom),DFT E_total (eV)
+p10_0,p10,Os,Os13,-6.0870,-85.1182
+p10_1,p10,Re,Re13,-7.8531,-107.3551
+p10_2,p10,Re,Re13,-7.8501,-107.3165
+p10_3,p10,Re,Re13,-7.8526,-107.3480
+p10_4,p10,Os,Os10Re3,-7.6020,-104.6466
+p50_0,p50,V,V13,-5.4722,-77.7103
+p50_1,p50,In,In10Bi3,-1.9234,-30.0274
+p50_2,p50,Ga,Ga13,-2.1893,-30.2241
+p90_Na,p90,Na,Na13,-0.8213,-11.9272
+p90_Cs1,p90,Cs,Cs13,-0.2249,-4.1961
+p90_Cs2,p90,Cs,Cs13,-0.2686,-4.7641
+p50_4,p50,Cs,Cs7ZnSbRuLiCuCa,-1.5296,-21.9163
+p90_1,p90,Li,Li7Cd2ZnWPBi,-1.9706,-27.9112

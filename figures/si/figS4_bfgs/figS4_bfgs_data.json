@@ -1,0 +1,8 @@
+{
+  "n_trajectories": 380,
+  "mean_steps": 55.87894736842105,
+  "median_steps": 49.0,
+  "mean_final_fmax": 12271.797953160529,
+  "median_final_fmax": 0.0926775,
+  "mean_energy_change": -11209.999876689475
+}

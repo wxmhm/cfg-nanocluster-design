@@ -1,0 +1,125 @@
+{
+  "n_dft_structures": 13,
+  "tier_analysis": {
+    "p10": {
+      "Re": 42,
+      "Os": 23
+    },
+    "p50": {
+      "V": 13,
+      "Ga": 13,
+      "In": 10,
+      "Cs": 7,
+      "Bi": 3,
+      "Zn": 1,
+      "Ru": 1,
+      "Cu": 1,
+      "Ca": 1,
+      "Sb": 1,
+      "Li": 1
+    },
+    "p90": {
+      "Cs": 26,
+      "Na": 13,
+      "Li": 7,
+      "Cd": 2,
+      "W": 1,
+      "Bi": 1,
+      "P": 1,
+      "Zn": 1
+    }
+  },
+  "property_correlation": [
+    {
+      "struct_id": "p10_0",
+      "e_form": -6.087043180216933,
+      "mean_en": 2.1999999999999997,
+      "mean_radius": 185.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p10_1",
+      "e_form": -7.853101343355854,
+      "mean_en": 1.8999999999999995,
+      "mean_radius": 188.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p10_2",
+      "e_form": -7.850132112586623,
+      "mean_en": 1.8999999999999995,
+      "mean_radius": 188.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p10_3",
+      "e_form": -7.8525551895097,
+      "mean_en": 1.8999999999999995,
+      "mean_radius": 188.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p10_4",
+      "e_form": -7.602041809580353,
+      "mean_en": 2.1307692307692303,
+      "mean_radius": 185.69230769230768,
+      "n_elements": 2
+    },
+    {
+      "struct_id": "p50_0",
+      "e_form": -5.472174531412704,
+      "mean_en": 1.6299999999999994,
+      "mean_radius": 171.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p50_1",
+      "e_form": -1.9233999235154615,
+      "mean_en": 1.8353846153846154,
+      "mean_radius": 154.15384615384616,
+      "n_elements": 2
+    },
+    {
+      "struct_id": "p50_2",
+      "e_form": -2.189338381638569,
+      "mean_en": 1.8099999999999996,
+      "mean_radius": 136.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p90_Na",
+      "e_form": -0.8212630355542612,
+      "mean_en": 0.9299999999999999,
+      "mean_radius": 190.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p90_Cs1",
+      "e_form": -0.22487321360285195,
+      "mean_en": 0.7899999999999999,
+      "mean_radius": 298.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p90_Cs2",
+      "e_form": -0.2685632423278891,
+      "mean_en": 0.7899999999999999,
+      "mean_radius": 298.0,
+      "n_elements": 1
+    },
+    {
+      "struct_id": "p50_4",
+      "e_form": -1.5296216069771906,
+      "mean_en": 1.1776923076923076,
+      "mean_radius": 234.23076923076923,
+      "n_elements": 7
+    },
+    {
+      "struct_id": "p90_1",
+      "e_form": -1.9706019936592403,
+      "mean_en": 1.4199999999999997,
+      "mean_radius": 159.3846153846154,
+      "n_elements": 6
+    }
+  ]
+}

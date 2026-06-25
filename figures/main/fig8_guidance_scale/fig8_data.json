@@ -1,0 +1,22 @@
+{
+  "0": {
+    "delta_pre": 0.95,
+    "delta_post": 0.0,
+    "good_pct": 100
+  },
+  "1": {
+    "delta_pre": 1.38,
+    "delta_post": 0.013,
+    "good_pct": 100
+  },
+  "2": {
+    "delta_pre": 3.46,
+    "delta_post": 0.0002,
+    "good_pct": 100
+  },
+  "4": {
+    "delta_pre": 8.8,
+    "delta_post": -2803,
+    "good_pct": 30
+  }
+}

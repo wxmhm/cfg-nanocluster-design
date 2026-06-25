@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Generated figures (reproducible from scripts)
+figures/**/*.png
+figures/**/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db

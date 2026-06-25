@@ -1,0 +1,16 @@
+Tier,Target E_form,Metric,CFG Value,RSS Value,Advantage
+p10,-5.7,Hit Rate,0.32,0.02,CFG 16.0× better
+p10,-5.7,Samples per Hit,3.12,50.0,CFG 16.0× fewer
+p10,-5.7,Element Diversity,4,2,CFG +2.0
+p10,-5.7,Quality %,62.0,61.0,CFG +1.0
+p10,-5.7,Acceleration,16.0,1.0,CFG 16.0× better
+p50,-1.828,Hit Rate,0.33,0.17,CFG 1.9× better
+p50,-1.828,Samples per Hit,3.03,5.88,CFG 1.9× fewer
+p50,-1.828,Element Diversity,10,13,CFG -3.0
+p50,-1.828,Quality %,79.0,60.0,CFG +19.0
+p50,-1.828,Acceleration,1.94,1.0,CFG 1.9× better
+p90,-0.177,Hit Rate,0.69,0.13,CFG 5.3× better
+p90,-0.177,Samples per Hit,1.45,7.69,CFG 5.3× fewer
+p90,-0.177,Element Diversity,11,8,CFG +3.0
+p90,-0.177,Quality %,55.0,59.0,CFG -4.0
+p90,-0.177,Acceleration,5.31,1.0,CFG 5.3× better

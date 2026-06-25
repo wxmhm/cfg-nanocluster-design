@@ -1,0 +1,34 @@
+{
+  "structures": [
+    {
+      "name": "Re\u2081\u2083",
+      "dft_label": "p10: -7.85 eV",
+      "file": "data/cluster_coordinates/model/MD_Re13.xyz"
+    },
+    {
+      "name": "Os\u2081\u2083",
+      "dft_label": "p10: -6.09 eV",
+      "file": "data/cluster_coordinates/model/MD_Os13.xyz"
+    },
+    {
+      "name": "V\u2081\u2083",
+      "dft_label": "p50: -5.47 eV",
+      "file": "data/cluster_coordinates/model/MD_V13.xyz"
+    },
+    {
+      "name": "Ga\u2081\u2083",
+      "dft_label": "p50: -2.19 eV",
+      "file": "data/cluster_coordinates/model/MD_Ga13.xyz"
+    },
+    {
+      "name": "Na\u2081\u2083",
+      "dft_label": "p90: -0.82 eV",
+      "file": "data/cluster_coordinates/model/MD_Na13.xyz"
+    },
+    {
+      "name": "Cs\u2081\u2083",
+      "dft_label": "p90: -0.27 eV",
+      "file": "data/cluster_coordinates/model/MD_Cs13.xyz"
+    }
+  ]
+}

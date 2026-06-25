@@ -1,0 +1,38 @@
+{
+  "p10": {
+    "target": -5.7,
+    "cfg_hit_rate": 0.32,
+    "rss_hit_rate": 0.02,
+    "cfg_samples_per_hit": 3.125,
+    "rss_samples_per_hit": 50.0,
+    "acceleration": 16.0,
+    "cfg_diversity": 4,
+    "rss_diversity": 2,
+    "cfg_quality": 62.0,
+    "rss_quality": 61.0
+  },
+  "p50": {
+    "target": -1.828,
+    "cfg_hit_rate": 0.33,
+    "rss_hit_rate": 0.17,
+    "cfg_samples_per_hit": 3.0303030303030303,
+    "rss_samples_per_hit": 5.88235294117647,
+    "acceleration": 1.941176470588235,
+    "cfg_diversity": 10,
+    "rss_diversity": 13,
+    "cfg_quality": 79.0,
+    "rss_quality": 60.0
+  },
+  "p90": {
+    "target": -0.177,
+    "cfg_hit_rate": 0.69,
+    "rss_hit_rate": 0.13,
+    "cfg_samples_per_hit": 1.4492753623188408,
+    "rss_samples_per_hit": 7.692307692307692,
+    "acceleration": 5.307692307692307,
+    "cfg_diversity": 11,
+    "rss_diversity": 8,
+    "cfg_quality": 55.0,
+    "rss_quality": 59.0
+  }
+}

@@ -1,0 +1,7 @@
+Experiment,Elements,nf,n_layers,n_epochs,Batch Size,LR,Final Train Loss,Final Val NLL,Model Type,Conditioning
+cfg_multielem_n13,55 elements (multi),256,6,2000,32,0.0002,0.1547,77.9,EGNN + CFG Diffusion,formation_energy
+cfg_formal_2000ep,Cr (single),128,4,2000,10,0.0002,0.1646,154.5,EGNN + CFG Diffusion,formation_energy
+overfit_cr13,Cr (single),128,4,500,10,0.0002,0.2084,N/A,EGNN (overfit study),formation_energy
+overfit_cr13_v3,Cr (single),128,6,1000,10,0.0002,0.2107,N/A,EGNN (overfit study),formation_energy
+overfit_final,Cr (single),128,4,5000,10,0.0002,0.1759,N/A,EGNN (overfit study),formation_energy
+overfit_v4,Cr (single),256,6,5000,10,0.0002,0.1672,N/A,EGNN (overfit study),formation_energy

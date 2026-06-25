@@ -1,0 +1,10 @@
+{
+  "data": "QCD 61,689 structures, 55 elements, N=3-55",
+  "training_data": "1,551 structures, 55 elements, N=13",
+  "model": "EGNN 256-dim, 6 layers, attention=True, tanh=True",
+  "diffusion": "T=1000, polynomial_2 schedule, l2 loss, 250 DDIM steps",
+  "training": "2000 epochs, batch_size=32, lr=2e-4, AdamW, ema_decay=0.9999",
+  "conditioning": "formation_energy, p_uncond=0.1, context_node_nf=1",
+  "guidance": "CFG w=2 for p10/p50, w=0 for p90",
+  "epoch_time": "~2.2s/epoch, total ~77 min"
+}

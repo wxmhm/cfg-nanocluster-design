@@ -1,0 +1,8 @@
+{
+  "architecture": "EGNN_dynamics_QM9",
+  "parameters": "~2M (nf=256, 6 layers, 55 element classes)",
+  "embedding": "[256, 58]",
+  "training_epochs": 2000,
+  "final_loss": 3.146,
+  "best_val_nll": -37.87
+}

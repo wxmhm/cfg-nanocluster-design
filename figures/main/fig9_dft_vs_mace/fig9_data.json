@@ -1,0 +1,60 @@
+{
+  "points": [
+    {
+      "e_form_mace": -6.3786,
+      "e_form_dft": -6.087043180216933,
+      "label": "p10_0"
+    },
+    {
+      "e_form_mace": -6.1892,
+      "e_form_dft": -7.853101343355854,
+      "label": "p10_1"
+    },
+    {
+      "e_form_mace": -5.7651,
+      "e_form_dft": -7.602041809580353,
+      "label": "p10_4"
+    },
+    {
+      "e_form_mace": -2.6853,
+      "e_form_dft": -5.472174531412704,
+      "label": "p50_0"
+    },
+    {
+      "e_form_mace": -1.7768,
+      "e_form_dft": -1.9233999235154615,
+      "label": "p50_1"
+    },
+    {
+      "e_form_mace": -1.5471,
+      "e_form_dft": -2.189338381638569,
+      "label": "p50_2"
+    },
+    {
+      "e_form_mace": -0.404,
+      "e_form_dft": -0.8212630355542612,
+      "label": "p90_Na"
+    },
+    {
+      "e_form_mace": 0.0003,
+      "e_form_dft": -0.22487321360285195,
+      "label": "p90_Cs1"
+    },
+    {
+      "e_form_mace": -1.2515,
+      "e_form_dft": -1.5296216069771906,
+      "label": "p50_4"
+    },
+    {
+      "e_form_mace": -1.3313,
+      "e_form_dft": -1.9706019936592403,
+      "label": "p90_1"
+    }
+  ],
+  "pearson_r": 0.949,
+  "spearman_r": 0.927,
+  "mae": 0.893,
+  "fit_slope": 1.1176178815613627,
+  "fit_intercept": -0.5130526981475562,
+  "n": 10
+}

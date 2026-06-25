@@ -1,0 +1,53 @@
+{
+  "description": "Template+Substitution Baseline: QCD geometry + random elements",
+  "parameters": {
+    "n_atoms": 13,
+    "n_samples_per_tier": 500,
+    "n_templates": 50,
+    "calculator": "MACE-MP medium"
+  },
+  "results": {
+    "p10": {
+      "tier": "p10",
+      "target": -5.7,
+      "window": 0.5,
+      "n_samples": 500,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "samples_per_hit": null,
+      "element_diversity": 69,
+      "quality_pct": 95.2,
+      "mean_e_form": -2.3436,
+      "std_e_form": 0.9921,
+      "mean_time_s": 0.16
+    },
+    "p50": {
+      "tier": "p50",
+      "target": -1.828,
+      "window": 0.3,
+      "n_samples": 500,
+      "hits": 167,
+      "hit_rate": 0.334,
+      "samples_per_hit": 2.99,
+      "element_diversity": 69,
+      "quality_pct": 96.0,
+      "mean_e_form": -1.5071,
+      "std_e_form": 0.8496,
+      "mean_time_s": 0.16
+    },
+    "p90": {
+      "tier": "p90",
+      "target": -0.177,
+      "window": 0.2,
+      "n_samples": 500,
+      "hits": 43,
+      "hit_rate": 0.086,
+      "samples_per_hit": 11.63,
+      "element_diversity": 69,
+      "quality_pct": 95.6,
+      "mean_e_form": -0.1968,
+      "std_e_form": 1.3054,
+      "mean_time_s": 0.16
+    }
+  }
+}
